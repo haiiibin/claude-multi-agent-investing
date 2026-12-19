@@ -4,16 +4,16 @@
 [![Release](https://img.shields.io/github/v/release/haiiibin/claude-multi-agent-investing)](https://github.com/haiiibin/claude-multi-agent-investing/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-A Claude Code framework where 12 agents (5 opinionated personas -- Buffett, Munger, Burry,
-bull, bear; 6 fact-gathering analysts; 1 portfolio-manager synthesizer) debate your portfolio
-through 13 slash commands. It is advisory only, tax-aware for Canadian accounts (taxable /
-TFSA / RRSP), and runs on nothing but a Claude Code subscription plus free data sources
-(Yahoo Finance, SEC EDGAR, Polymarket, web search) -- zero extra API cost.
+This Claude Code framework supports portfolio research across Canadian taxable, TFSA and RRSP accounts. Its 13 slash commands use different combinations of 12 agents, including five investment personas, six analysts and a portfolio manager. It uses public data sources and never places trades.
 
-Internally the system calls itself "FA" (Financial Assistant) -- that name shows up in
+The project uses the name "FA" (Financial Assistant) in
 `CLAUDE.md` and the bootstrap scripts. All paths below are relative to this repo's root.
 
-![claude-multi-agent-investing demo: /research dispatches 5 personas and 2 analysts, then the portfolio-manager synthesizes a 5-level rating with tax-aware account routing](docs/demo.gif)
+### How a single-stock review works
+
+[`/research TICKER`](.claude/commands/research.md) brings together five perspectives. Buffett, Munger and Burry assess the investment independently. Bull and Bear make the strongest case on each side. Their arguments help test the thesis and do not count as two extra votes.
+
+The report summarizes disagreements, identifies what would change the conclusion and checks any existing positions across accounts. The broader [`/weekly-brief`](.claude/commands/weekly-brief.md) workflow adds analyst input and a portfolio-manager review.
 
 ## Agents
 
