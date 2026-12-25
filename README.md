@@ -6,6 +6,10 @@
 
 This Claude Code framework supports portfolio research across Canadian taxable, TFSA and RRSP accounts. Its 13 slash commands use different combinations of 12 agents, including five investment personas, six analysts and a portfolio manager. It uses public data sources and never places trades.
 
+**[Interactive demo · Try the five-agent voting rules →](https://haiiibin.github.io/lab/#agents)**
+
+Change an independent view or remove an argument to see which signals count. Runs in the browser without an install.
+
 The project uses the name "FA" (Financial Assistant) in
 `CLAUDE.md` and the bootstrap scripts. All paths below are relative to this repo's root.
 
